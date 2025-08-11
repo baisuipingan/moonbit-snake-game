@@ -1,0 +1,11 @@
+{
+  "name": "moonbit/snake",
+  "version": "0.1.0",
+  "readme": "README.md",
+  "repository": "",
+  "license": "Apache-2.0",
+  "keywords": ["game", "snake", "canvas", "html5"],
+  "description": "A classic Snake game implemented in MoonBit with HTML5 Canvas rendering",
+  "source": "src",
+  "targets": ["wasm-gc", "js"]
+}
